@@ -1,7 +1,7 @@
 {
-  "versao": "0.9.8",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.8/OBEX-Setup.exe",
-  "sha256": "161afeb8204e13ff59c618b7a42458169fb3cecdfd6835cde8ec117c94185db9",
+  "versao": "0.9.9",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.9/OBEX-Setup.exe",
+  "sha256": "ac6ed9f60ce1793c0ecea7ff358d81c586f98c9c86e6b1c800173c8464d64d2d",
   "obrigatoria": true,
-  "notas": "Os relatórios em PDF podem sair sem o nome e sem o CPF ou CNPJ. A opção vem marcada; desmarque ao gerar."
+  "notas": "Extratos e ativos em lista: clique no título da coluna para ordenar, e de novo para inverter.\nA lista de ativos mostra o resultado de cada um, positivo ou negativo, e o rendimento líquido por mês."
 }
