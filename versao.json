@@ -1,7 +1,7 @@
 {
-  "versao": "0.9.4",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.4/OBEX-Setup.exe",
-  "sha256": "9c4d37db1d9003f715e91250763629c81b8777fa82800aad67d257d8085c18e7",
+  "versao": "0.9.5",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.5/OBEX-Setup.exe",
+  "sha256": "6d78cf67a34677a2bb47548f9e58a1c56c1b4c5e147bc22d3b66a2409b3d0e60",
   "obrigatoria": true,
-  "notas": "Notas fiscais: locação de bens móveis e Não incidência de ISS, com a alíquota do Simples calculada sozinha.\nO endereço é preenchido pelo CEP, e a emissão mostra cada etapa.\nAs notas de cada cliente ficam na página dele, para baixar uma ou várias."
+  "notas": "Ativos de cara nova: fichas, janela com resumo e gráficos de valor, depreciação e rendimento.\nRegistre avaliações, rendimentos e custos, preencha vários ativos de uma vez e cadastre gado.\nBotões alinhados e do mesmo tamanho em todas as telas."
 }
