@@ -1,7 +1,7 @@
 {
-  "versao": "0.9.7",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.7/OBEX-Setup.exe",
-  "sha256": "c6c39153c058f06e3371e0b774b2b0659c53279aaa0601c0c7797af8c0600941",
+  "versao": "0.9.8",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.8/OBEX-Setup.exe",
+  "sha256": "161afeb8204e13ff59c618b7a42458169fb3cecdfd6835cde8ec117c94185db9",
   "obrigatoria": true,
-  "notas": "Relatório financeiro em PDF refeito: usa as movimentações dos extratos, com gráfico, gastos por categoria e categorias mês a mês. Começa com o período e os filtros que estão na tela."
+  "notas": "Os relatórios em PDF podem sair sem o nome e sem o CPF ou CNPJ. A opção vem marcada; desmarque ao gerar."
 }
