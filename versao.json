@@ -1,7 +1,7 @@
 {
-  "versao": "0.9.5",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.5/OBEX-Setup.exe",
-  "sha256": "6d78cf67a34677a2bb47548f9e58a1c56c1b4c5e147bc22d3b66a2409b3d0e60",
+  "versao": "0.9.6",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.6/OBEX-Setup.exe",
+  "sha256": "c87483367d829e0736f5e88c707c46c2ce57a42e6e1c920799cad24ddf8dd613",
   "obrigatoria": true,
-  "notas": "Ativos de cara nova: fichas, janela com resumo e gráficos de valor, depreciação e rendimento.\nRegistre avaliações, rendimentos e custos, preencha vários ativos de uma vez e cadastre gado.\nBotões alinhados e do mesmo tamanho em todas as telas."
+  "notas": "O master da conta pode excluir notas fiscais, inclusive as já emitidas. A exclusão vale só no OBEX: para anular no governo, use Cancelar nota."
 }
