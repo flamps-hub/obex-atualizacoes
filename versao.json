@@ -1,7 +1,7 @@
 {
-  "versao": "0.11.0",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.11.0/OBEX-Setup.exe",
-  "sha256": "9263285d87a450e16d987507f78ab091d0c90ab80b00c542713af5f9b8dd5a99",
+  "versao": "0.11.1",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.11.1/OBEX-Setup.exe",
+  "sha256": "72e3faac61203de07c1a3fe5ddfeed1f45fac47979261716ab3aa1616a9a41c3",
   "obrigatoria": true,
-  "notas": "Ativos: cadastre os sites onde você acompanha os seus ativos em Ativos, Atualizar, Configurar buscas. O programa abre o site, lê a lista e mostra o que mudou antes de gravar."
+  "notas": "Busca de ativos: passa sozinha por todas as páginas da lista e nunca troca um campo preenchido por vazio."
 }
