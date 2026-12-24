@@ -1,7 +1,7 @@
 {
-  "versao": "0.9.6",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.6/OBEX-Setup.exe",
-  "sha256": "c87483367d829e0736f5e88c707c46c2ce57a42e6e1c920799cad24ddf8dd613",
+  "versao": "0.9.7",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.7/OBEX-Setup.exe",
+  "sha256": "c6c39153c058f06e3371e0b774b2b0659c53279aaa0601c0c7797af8c0600941",
   "obrigatoria": true,
-  "notas": "O master da conta pode excluir notas fiscais, inclusive as já emitidas. A exclusão vale só no OBEX: para anular no governo, use Cancelar nota."
+  "notas": "Relatório financeiro em PDF refeito: usa as movimentações dos extratos, com gráfico, gastos por categoria e categorias mês a mês. Começa com o período e os filtros que estão na tela."
 }
