@@ -1,7 +1,7 @@
 {
-  "versao": "0.11.1",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.11.1/OBEX-Setup.exe",
-  "sha256": "72e3faac61203de07c1a3fe5ddfeed1f45fac47979261716ab3aa1616a9a41c3",
+  "versao": "0.12.0",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.12.0/OBEX-Setup.exe",
+  "sha256": "54ac99e57c25e32493cb325a4d68994b36f66080dbf207d71c6a74cc290c8df4",
   "obrigatoria": true,
-  "notas": "Busca de ativos: passa sozinha por todas as páginas da lista e nunca troca um campo preenchido por vazio."
+  "notas": "Ativos: campo Quanto já rendeu, atualizado pela busca no site. A busca lê a localização e os detalhes de cada ativo, mostra o andamento na janela do site e avisa quando termina."
 }
