@@ -1,7 +1,7 @@
 {
-  "versao": "0.9.9",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.9/OBEX-Setup.exe",
-  "sha256": "ac6ed9f60ce1793c0ecea7ff358d81c586f98c9c86e6b1c800173c8464d64d2d",
+  "versao": "0.10.0",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.10.0/OBEX-Setup.exe",
+  "sha256": "d40f08aa4f2ebb527208dd4cd42dfe9f551002a3428d1c624a7e782f08fc8084",
   "obrigatoria": true,
-  "notas": "Extratos e ativos em lista: clique no título da coluna para ordenar, e de novo para inverter.\nA lista de ativos mostra o resultado de cada um, positivo ou negativo, e o rendimento líquido por mês."
+  "notas": "Excluir vários de uma vez: marque os itens, ou todos, em notas fiscais, documentos de clientes, lançamentos, extratos, importações e ativos em lista."
 }
