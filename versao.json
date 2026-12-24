@@ -1,7 +1,7 @@
 {
-  "versao": "0.9.1",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.1/OBEX-Setup.exe",
-  "sha256": "c74ee3386a40fcbd933aba0c10f6a9239daf54184e2a34863f45905b33ff9640",
-  "obrigatoria": false,
-  "notas": "Aba Recorrentes no Financeiro: assinaturas, contas fixas e compras parceladas, com o que falta pagar.\nAgenda com contas a pagar e a receber, pagamentos, recebimentos, faturas e notas fiscais.\nClientes e fornecedores em fichas de A a Z, com página própria.\nFinanceiro com visão geral em gráfico, um seletor único de contas e menu mais simples."
+  "versao": "0.9.2",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.9.2/OBEX-Setup.exe",
+  "sha256": "c75523d2e4cec645af21f8d6fd79ec6b4bd9a627dba6a6a8fc2e3ecba8be82d6",
+  "obrigatoria": true,
+  "notas": "O OBEX agora se atualiza sozinho.\nAba Recorrentes no Financeiro: assinaturas, contas fixas e compras parceladas, com o que falta pagar.\nAgenda com contas a pagar e a receber, pagamentos, recebimentos, faturas e notas fiscais.\nClientes e fornecedores em fichas de A a Z, com página própria.\nFinanceiro com visão geral em gráfico, um seletor único de contas e menu mais simples."
 }
