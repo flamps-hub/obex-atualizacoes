@@ -1,7 +1,7 @@
 {
-  "versao": "0.12.0",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.12.0/OBEX-Setup.exe",
-  "sha256": "54ac99e57c25e32493cb325a4d68994b36f66080dbf207d71c6a74cc290c8df4",
+  "versao": "0.13.0",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.13.0/OBEX-Setup.exe",
+  "sha256": "ab08f09ebcec22454894bc9653b50e8e6067d3f27ee4cc9e64faa538f3c2a3a3",
   "obrigatoria": true,
-  "notas": "Ativos: campo Quanto já rendeu, atualizado pela busca no site. A busca lê a localização e os detalhes de cada ativo, mostra o andamento na janela do site e avisa quando termina."
+  "notas": "Ativos: até 4 fotos por ativo, com a capa no lugar do ícone. Exportação corrigida e com fotos, em PDF, Excel ou CSV, de todos ou só dos marcados."
 }
