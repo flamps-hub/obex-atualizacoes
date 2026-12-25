@@ -1,7 +1,7 @@
 {
-  "versao": "0.15.2",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.2/OBEX-Setup.exe",
-  "sha256": "87c6bbca490262aafe259ee20c1317fb067992932a873441e8f52fe1d955b10a",
+  "versao": "0.15.3",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.3/OBEX-Setup.exe",
+  "sha256": "c13cc55378c9b0d9e7798d12dda14275ce005f4b9f2c7ef684ead8fb5a3cc87f",
   "obrigatoria": true,
-  "notas": "Investimentos: exclua vários de uma vez. Assinaturas: desenhe a sua assinatura no selo. Administração: contas podem ter leituras por IA sem limite."
+  "notas": "Assinaturas: QR code opcional no selo, para conferir a cópia impressa pela câmera do celular ou no Validar, do ITI. Dá para desligar quando quiser."
 }
