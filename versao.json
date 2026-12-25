@@ -1,7 +1,7 @@
 {
-  "versao": "0.15.1",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.1/OBEX-Setup.exe",
-  "sha256": "07257e26fd6ccaca5ac9f87732263a0901ddeb79671a9d10ffbe8ce9fac2b2d6",
+  "versao": "0.15.2",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.2/OBEX-Setup.exe",
+  "sha256": "87c6bbca490262aafe259ee20c1317fb067992932a873441e8f52fe1d955b10a",
   "obrigatoria": true,
-  "notas": "Investimentos: o histórico da bolsa pesa menos no computador e o investimento sem quantidade espera a cotação do dia da compra antes de calcular. Aba nova da versão anterior: fundos, Tesouro, renda fixa, ações, FIIs e ouro, com comparação com CDI, poupança, inflação e bolsa."
+  "notas": "Investimentos: exclua vários de uma vez. Assinaturas: desenhe a sua assinatura no selo. Administração: contas podem ter leituras por IA sem limite."
 }
