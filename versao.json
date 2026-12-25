@@ -1,7 +1,7 @@
 {
-  "versao": "0.13.0",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.13.0/OBEX-Setup.exe",
-  "sha256": "ab08f09ebcec22454894bc9653b50e8e6067d3f27ee4cc9e64faa538f3c2a3a3",
+  "versao": "0.14.0",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.14.0/OBEX-Setup.exe",
+  "sha256": "9a37c311dbb2d165cf13bf93c097c787692f70b530bf535586124012af041088",
   "obrigatoria": true,
-  "notas": "Ativos: até 4 fotos por ativo, com a capa no lugar do ícone. Exportação corrigida e com fotos, em PDF, Excel ou CSV, de todos ou só dos marcados."
+  "notas": "Nova aba Assinaturas: assine PDF com o certificado digital ou pelo gov.br, e veja quem já assinou. Busca de ativos: entra sozinha em mais tipos de site."
 }
