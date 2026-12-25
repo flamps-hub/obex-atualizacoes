@@ -1,7 +1,7 @@
 {
-  "versao": "0.15.4",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.4/OBEX-Setup.exe",
-  "sha256": "14946f73b67e2f64d71c45085529ed690cd98c5934a3eea1eedb2a6d4295e86f",
+  "versao": "0.15.5",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.5/OBEX-Setup.exe",
+  "sha256": "ab0e54807b0f41fd07d971631e7571cd3d785f082274769c63d40e5b28fcef3a",
   "obrigatoria": true,
-  "notas": "Notas fiscais também para pessoa física, pelo CPF ou pelo CNPJ da pessoa física. Busca de ativos: o programa passa sozinho pela página de boas-vindas de sites como o da allu."
+  "notas": "Entrada nova, com a apresentação do programa e a opção Me manter conectado. Em janelas grandes, as páginas agora ocupam melhor o espaço."
 }
