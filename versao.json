@@ -1,7 +1,7 @@
 {
-  "versao": "0.14.0",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.14.0/OBEX-Setup.exe",
-  "sha256": "9a37c311dbb2d165cf13bf93c097c787692f70b530bf535586124012af041088",
+  "versao": "0.15.0",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.0/OBEX-Setup.exe",
+  "sha256": "f90b1c6ed7c2d4e31e0d98cd0bcaf48dbdbe0120b6ee362c29dd8936f0c32eab",
   "obrigatoria": true,
-  "notas": "Nova aba Assinaturas: assine PDF com o certificado digital ou pelo gov.br, e veja quem já assinou. Busca de ativos: entra sozinha em mais tipos de site."
+  "notas": "Nova aba Investimentos: fundos, Tesouro, renda fixa, ações, FIIs, ouro e outros, com gráfico, rendimento e comparação com CDI, poupança, inflação e bolsa. Importa o extrato do BTG, a planilha da B3 e, com IA, os outros bancos."
 }
