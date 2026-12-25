@@ -1,7 +1,7 @@
 {
-  "versao": "0.15.0",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.0/OBEX-Setup.exe",
-  "sha256": "f90b1c6ed7c2d4e31e0d98cd0bcaf48dbdbe0120b6ee362c29dd8936f0c32eab",
+  "versao": "0.15.1",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.1/OBEX-Setup.exe",
+  "sha256": "07257e26fd6ccaca5ac9f87732263a0901ddeb79671a9d10ffbe8ce9fac2b2d6",
   "obrigatoria": true,
-  "notas": "Nova aba Investimentos: fundos, Tesouro, renda fixa, ações, FIIs, ouro e outros, com gráfico, rendimento e comparação com CDI, poupança, inflação e bolsa. Importa o extrato do BTG, a planilha da B3 e, com IA, os outros bancos."
+  "notas": "Investimentos: o histórico da bolsa pesa menos no computador e o investimento sem quantidade espera a cotação do dia da compra antes de calcular. Aba nova da versão anterior: fundos, Tesouro, renda fixa, ações, FIIs e ouro, com comparação com CDI, poupança, inflação e bolsa."
 }
