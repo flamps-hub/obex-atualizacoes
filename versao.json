@@ -1,7 +1,7 @@
 {
-  "versao": "0.15.5",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.5/OBEX-Setup.exe",
-  "sha256": "ab0e54807b0f41fd07d971631e7571cd3d785f082274769c63d40e5b28fcef3a",
+  "versao": "0.15.7",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.7/OBEX-Setup.exe",
+  "sha256": "77b9c4c06b990693f16591ad5c904d3b50fe27f43150af56139dcb6624dc9682",
   "obrigatoria": true,
-  "notas": "Entrada nova, com a apresentação do programa e a opção Me manter conectado. Em janelas grandes, as páginas agora ocupam melhor o espaço."
+  "notas": "Assinaturas: escolha o lugar do selo arrastando na página e exclua vários documentos de uma vez. O QR code agora só mostra o documento no Validar, do ITI, com o código impresso no selo."
 }
