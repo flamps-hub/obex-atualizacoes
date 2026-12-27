@@ -1,7 +1,7 @@
 {
-  "versao": "0.15.7",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.15.7/OBEX-Setup.exe",
-  "sha256": "77b9c4c06b990693f16591ad5c904d3b50fe27f43150af56139dcb6624dc9682",
+  "versao": "0.16.0",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.16.0/OBEX-Setup.exe",
+  "sha256": "d98b731ea7d639b85cf07d9701f54549a75402a8b1a4b165f9c1c36c50802e09",
   "obrigatoria": true,
-  "notas": "Assinaturas: escolha o lugar do selo arrastando na página e exclua vários documentos de uma vez. O QR code agora só mostra o documento no Validar, do ITI, com o código impresso no selo."
+  "notas": "Faturas com vários cartões: cada um entra separado, e você escolhe quais cartões e lançamentos importar. Movimentações do banco e do cartão podem ser excluídas, uma a uma ou várias de uma vez."
 }
