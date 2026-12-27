@@ -1,7 +1,7 @@
 {
-  "versao": "0.16.0",
-  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.16.0/OBEX-Setup.exe",
-  "sha256": "d98b731ea7d639b85cf07d9701f54549a75402a8b1a4b165f9c1c36c50802e09",
+  "versao": "0.17.0",
+  "url": "https://github.com/flamps-hub/obex-atualizacoes/releases/download/v0.17.0/OBEX-Setup.exe",
+  "sha256": "ead0f9cab84c045f4c411f0ac310697ee80d85dac6cc0b8d054bb0c1bfeba5dd",
   "obrigatoria": true,
-  "notas": "Faturas com vários cartões: cada um entra separado, e você escolhe quais cartões e lançamentos importar. Movimentações do banco e do cartão podem ser excluídas, uma a uma ou várias de uma vez."
+  "notas": "Agenda com compromissos, só seus ou de todos da conta, com repetição. Avisos no Windows dos compromissos e das contas que vencem: em Agenda, Avisos."
 }
